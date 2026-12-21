@@ -1,5 +1,7 @@
 # web-pi
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > A **minimalist** web UI for the [pi](https://pi.dev) coding agent —
 > built for developers who want the power of pi with a clean, distraction-free
 > interface, plus easy management of skills, extensions, and external
@@ -124,7 +126,7 @@ web-pi/
 - A mid-turn browser refresh loses the in-progress streamed output until the
   SDK persists on turn end; reconnect replays from snapshot (see
   `.wayfinder/tickets/G05-*`).
-- Licensed under MIT.
+- Licensed under MITNC-1.0 — see [LICENSE](LICENSE).
 
 ---
 
@@ -195,4 +197,4 @@ models,Save,然后聊天。
   `.wayfinder/tickets/G01-*`。)
 - 流式输出中途刷新会丢在途流,直到 SDK turn 结束落盘;重连可从 snapshot 回放(见
   `.wayfinder/tickets/G05-*`)。
-- MIT 许可证。
+- MITNC-1.0 许可证，详见 [LICENSE](LICENSE)。
